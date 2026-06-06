@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'net.sixik.sam'
-version = '1.0-SNAPSHOT'
+version = '1.0.0'
 
 def osName = System.getProperty('os.name').toLowerCase(java.util.Locale.ROOT)
 def lwjglNatives = osName.contains('win')
